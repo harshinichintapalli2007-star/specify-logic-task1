@@ -1,0 +1,7 @@
+step,activity,decision_or_action,output_or_evidence
+1,Source review,Read the field definitions and 16 practice rows pasted in the task brief.,practice-data.csv; data-dictionary.csv
+2,Preserve source values,Recreated the 16 records without changing case IDs or values; marked source limitation in README.,practice-data.csv
+3,Derive logic,Compared all rows and identified the sole asserted-output combination; wrote Boolean equation.,README.md; digital_controller.v
+4,Generate truth table,"Enumerated all 2^4=16 combinations of reset, enable, input_a, input_b.",truth-table.csv
+5,Validate,"Checked one normal case, one missing-input case, and one out-of-range case.",validation-results.csv
+6,Document,"Recorded clock/reset assumptions, setup, limitations, and reproduction steps.",README.md

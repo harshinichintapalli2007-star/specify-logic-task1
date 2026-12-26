@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+case_id,T01,Synthetic identifier; preserve as text
+reset,0,Active-high reset; fictional practice value; binary 0/1
+enable,0,Controller enable; binary 0/1
+input_a,0,Input A; binary 0/1
+input_b,0,Input B; binary 0/1
+expected_output,0,Expected controller output; binary 0/1
